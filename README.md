@@ -1,4 +1,4 @@
-<p align="center"><img src="icon.svg" width="96" alt="Pigmentum"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lumantir/.github/main/assets/olho.gif" width="96" alt="Pigmentum"></p>
 
 <h1 align="center">Pigmentum</h1>
 <p align="center"><b>Let any AI use Canva. You approve.</b><br>A guard between any AI and your Canva account, by Lumantir.</p>
