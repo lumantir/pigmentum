@@ -1,0 +1,16 @@
+{
+  "name": "pictor",
+  "version": "0.1.0",
+  "description": "Canva inside DeepSeek Harness: the AI designs, you approve. Create, edit and export designs in your Canva account through Canva's official MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Lumantir <contact@lumantir.com> (https://lumantir.com)",
+  "homepage": "https://github.com/lumantir/pictor",
+  "repository": { "type": "git", "url": "git+https://github.com/lumantir/pictor.git" },
+  "bugs": { "url": "https://github.com/lumantir/pictor/issues" },
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "canva", "mcp", "design"],
+  "engines": { "dsh": ">=0.2.2-rc.5" },
+  "exports": { "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

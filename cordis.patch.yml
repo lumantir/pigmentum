@@ -1,0 +1,16 @@
+# Pictor: connects the official Canva MCP server (https://mcp.canva.com/mcp).
+# Canva uses OAuth, so the `mcp-remote` bridge opens the browser once for
+# sign-in and stores the token in ~/.mcp-auth. Requires Node.js (npx) on PATH.
+- insert:
+    - id: canva-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: canva
+        transport: stdio
+        command: npx
+        args:
+          - -y
+          - mcp-remote@latest
+          - https://mcp.canva.com/mcp
+        toolCallTimeoutMs: 180000
+        failOnStartupError: false
