@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pigmentum"
+version = "0.2.0"
+description = "Let any AI use Canva. You approve: a guard between any MCP client and Canva's official MCP server, with approval before saving, deleting, commenting or publishing, export limits and a hash-chained journal."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Lumantir", email = "contact@lumantir.com" }]
+keywords = ["mcp", "canva", "design", "ai-agents", "security", "permissions", "audit"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+  "Topic :: Multimedia :: Graphics",
+  "Intended Audience :: Developers",
+]
+dependencies = ["tomli>=2.0; python_version < '3.11'"]
+
+[project.urls]
+Homepage = "https://github.com/lumantir/pigmentum"
+Issues = "https://github.com/lumantir/pigmentum/issues"
+Donate = "https://lumantir.com/en/donate/"
+
+[project.scripts]
+pigmentum = "pigmentum.cli:main"
+
+[tool.setuptools]
+packages = ["pigmentum"]

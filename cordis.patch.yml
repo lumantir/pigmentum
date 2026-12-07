@@ -1,6 +1,8 @@
-# Pictor: connects the official Canva MCP server (https://mcp.canva.com/mcp).
-# Canva uses OAuth, so the `mcp-remote` bridge opens the browser once for
-# sign-in and stores the token in ~/.mcp-auth. Requires Node.js (npx) on PATH.
+# Pigmentum, plain: connects the official Canva MCP server (https://mcp.canva.com/mcp) with no guard.
+# For the guarded version (approval before saving, deleting, commenting or publishing, export limits and a
+# journal), install integrations/deepseek-harness-guarded instead and `pip install pigmentum`.
+# Canva uses OAuth, so the `mcp-remote` bridge opens the browser once for sign-in and stores the token in
+# ~/.mcp-auth. Requires Node.js (npx) on PATH.
 - insert:
     - id: canva-mcp
       name: '@deepseek-ai/dsh-mcp-client'

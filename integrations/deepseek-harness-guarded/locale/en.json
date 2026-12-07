@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pigmentum guard (Canva)",
+    "description": "Canva under your approval. The agent can search, create, edit and export designs in your Canva account, but saving over a design, deleting pages, commenting, publishing a template and moving items wait for your yes, enforced in code; exports are limited per hour and every action goes to a hash-chained journal. Requires `pip install pigmentum` (Python 3.10+) and Node.js. Rules live in ~/.pigmentum/rules.toml (run `pigmentum init`). When the agent asks for something that needs you, a Pigmentum window appears on your screen; no answer means no. Do not enable it together with the plain Pigmentum bundle: both use the server name canva. Not affiliated with or endorsed by Canva."
+  }
+}

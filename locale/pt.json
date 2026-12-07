@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Pictor (Canva)",
-    "description": "O Canva dentro do DeepSeek Harness: a IA desenha, você aprova. Conecta a sua conta do Canva pelo servidor MCP oficial do Canva, para que o agente possa buscar, criar, editar, redimensionar e exportar designs (posts, apresentações, imagens e mais) quando você pedir. Edições em um design existente abrem um rascunho: o agente mostra uma prévia e só salva depois que você aprova. Na primeira inicialização abre uma janela do navegador para o login no Canva; o token fica salvo em ~/.mcp-auth. Requer Node.js (npx). Sem afiliação nem endosso do Canva. Desativar remove as ferramentas mcp__canva__*."
+    "title": "Pigmentum (Canva)",
+    "description": "Deixe qualquer IA usar o Canva. Você aprova. Conecta a sua conta do Canva pelo servidor MCP oficial do Canva, para que o agente possa buscar, criar, editar, redimensionar e exportar designs quando você pedir. Esta é a conexão simples, sem guarda: para aprovação em código antes de salvar, apagar páginas, comentar ou publicar, mais limites de exportação e um diário, instale o bundle com guarda em integrations/deepseek-harness-guarded e rode `pip install pigmentum`. Na primeira inicialização abre uma janela do navegador para o login no Canva; o token fica salvo em ~/.mcp-auth. Requer Node.js (npx). Sem afiliação nem endosso do Canva. Desativar remove as ferramentas mcp__canva__*."
   }
 }

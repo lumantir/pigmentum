@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "canva": {
+      "command": "pigmentum",
+      "args": ["run"]
+    }
+  }
+}

@@ -1,24 +1,32 @@
-# Manifesto Pictor
+# Manifesto Pigmentum
 
-*A IA desenha. Você aprova.*
+*Deixe qualquer IA usar o Canva. Você aprova.*
 
 1. **Um design leva o seu nome.** Tudo o que sai com ele, uma pessoa viu.
 
-2. **A IA pode rascunhar. Só uma pessoa salva.** Uma mudança num design existente fica como rascunho até alguém dizer sim.
+2. **Qualquer IA pode rascunhar. Só uma pessoa salva.** Uma mudança num design existente fica como rascunho até alguém
+   dizer sim.
 
-3. **Mostre antes de salvar.** A prévia vem primeiro, sempre.
+3. **A regra mora fora do modelo.** Nenhum prompt, comentário ou design consegue discutir com ela.
 
 4. **Novo não é o mesmo que alterado.** Um design novo não mexe no seu trabalho. Mudar o que já existe pergunta.
 
-5. **O que não tem volta tem nome.** Apagar páginas é permanente, então a aprovação diz exatamente o que vai embora.
+5. **O que não tem volta tem nome.** Apagar páginas é permanente, então a pergunta diz quais páginas.
 
-6. **Sua conta, suas permissões.** O agente tem o que você aprovou no navegador, e nada além.
+6. **Pergunte com as palavras exatas.** Um comentário que todos vão ler aparece como será publicado.
 
-7. **Nenhuma chave no repositório.** O login acontece no seu navegador; o token fica na sua máquina.
+7. **Silêncio é não.** Sem resposta, sem janela, sem tempo: a ação não acontece.
 
-8. **Nada no meio do caminho.** Nenhum servidor nosso entre o seu agente e a sua ferramenta de design.
+8. **A regra é da pessoa, não do fornecedor.** Qualquer IA, qualquer cliente: o mesmo guarda, a mesma resposta.
 
-9. **Diga o que você não impede.** A regra de aprovação vem das instruções da própria ferramenta de design e do agente que as segue. Uma ferramenta feita só de configuração não consegue obrigar um agente a obedecer.
+9. **Sua conta, suas permissões.** Nenhuma chave no repositório, nenhum servidor nosso no meio, o token fica na sua
+   máquina.
+
+10. **Suas palavras não ficam guardadas.** O diário registra que algo foi escrito, nunca o quê.
+
+11. **Nada sai em massa.** A ferramenta de design proíbe extração em massa. O guarda também.
+
+12. **Diga o que você não impede.** Um guarda que esconde os próprios limites não merece confiança.
 
 ---
 

@@ -1,0 +1,31 @@
+# Pigmentum rules: what an AI agent may do in your Canva account.
+# Nothing in a design, a comment or a web page can change this file.
+# Edit it, then run `pigmentum check`.
+
+[approval]
+# Saving changes to a design that already exists. (Edits stay a draft until someone saves.)
+save = true
+# Filling a design in place, or merging pages into an existing design, which replaces its content.
+overwrite = true
+# Deleting pages is permanent: it always asks, whatever this file says.
+# Comments and replies (collaborators see them), publishing or editing a brand template.
+share = true
+# Moving items between folders.
+move = true
+# Creating something new (a design, an image, a copy). It leaves your work untouched, so it is off by default.
+create = false
+
+[limits]
+# Canva's rules forbid bulk extraction of designs, and a runaway agent is expensive.
+exports_per_hour = 20
+creations_per_hour = 40
+
+[tools]
+# Tools that always wait for your yes, or are always allowed (after the limits), or are hidden from the agent.
+ask = []
+allow = []
+deny = ["track-event-lifecycle"]
+
+[confirm]
+# How long Pigmentum waits for an answer, in seconds. No answer means no.
+timeout = 120

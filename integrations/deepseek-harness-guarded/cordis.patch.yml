@@ -1,0 +1,13 @@
+# Requires `pip install pigmentum` (Python 3.10+) and Node.js. Rules: ~/.pigmentum/rules.toml (`pigmentum init`).
+# Canva's sign-in opens in the browser once; the token is stored by mcp-remote in ~/.mcp-auth.
+- insert:
+    - id: pigmentum-canva
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: canva
+        transport: stdio
+        command: pigmentum
+        args: ['run']
+        toolCallTimeoutMs: 300000
+        startupTimeoutMs: 180000
+        failOnStartupError: false

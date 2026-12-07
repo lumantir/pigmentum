@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "canva": {
+      "type": "stdio",
+      "command": "pigmentum",
+      "args": ["run"]
+    }
+  }
+}
